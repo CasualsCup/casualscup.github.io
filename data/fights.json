@@ -1,48 +1,48 @@
 {
   "_source": "Fight facts from the HockeyFights.com 2026-27 regular season fight log (fan votes and ratings as read 2026-10-14); ownership from ESPN league 1867179300 rosters read 2026-10-14. Video links are the YouTube clips embedded on each HockeyFights fight page.",
   "fightOfTheWeek": {
-    "week": "9",
-    "title": "Landeskog vs. McBain: Ninety-Five Percent of a Beating",
-    "date": "Wednesday, November 18, 2026",
-    "game": "Colorado Avalanche vs. Utah Mammoth",
-    "when": "2nd Period, 5:26",
+    "week": "10",
+    "title": "Jeannot vs. Bauer: The Nine-Point-Oh Tilly",
+    "date": "Wednesday, November 25, 2026",
+    "game": "Winnipeg Jets vs. Boston Bruins",
+    "when": "1st Period, 10:49",
     "fighters": [
       {
-        "name": "Gabriel Landeskog",
-        "nhl": "Colorado Avalanche",
+        "name": "Tanner Jeannot",
+        "nhl": "Boston Bruins",
         "pos": "LW",
-        "owner": "Chicago Bedards"
+        "owner": "carter hart hate club"
       },
       {
-        "name": "Jack McBain",
-        "nhl": "Utah Mammoth",
-        "pos": "C",
-        "owner": "Something's Bruin"
+        "name": "Tyrel Bauer",
+        "nhl": "Winnipeg Jets",
+        "pos": "D",
+        "owner": "mentally bedarded"
       }
     ],
-    "vote": "McBain 95%, Landeskog 5%, Draw 0%",
+    "vote": "Jeannot 68%, Bauer 15%, draw 16%. Rated 9.07 from 182 votes, the best tilly of the week by a mile.",
     "videos": [
       {
-        "label": "Watch the tape",
-        "url": "https://www.youtube.com/watch?v=b00238xfGTc"
+        "label": "Bauer vs. Jeannot on YouTube",
+        "url": "https://www.youtube.com/watch?v=riHaUK1fPCU"
       }
     ],
-    "shoresy": "Owner versus owner, Bedards versus Bruin, and Michael G. got his captain folded like a lawn chair. Ninety-five percent for McBain, five for Landeskog, zero for draw, which means even Michael's mom voted McBain. Rating 6.75 from 60 votes, best tilly of the week. Matthew V. has McBain sitting top of his roster by projection and now he gooned his way into the fight lead too. Michael, your guy dropped the mitts with a centre who hits for a living and you watched it like a pay-per-view you paid for. Nine out of ten, two minutes for bringing a playmaker to a punch-up.",
-    "goon": "Sorry, Michael. Landeskog is a captain and captains answer the bell, I respect that so much. McBain just answered it louder. Ninety-five percent from 60 votes, that is one knuckle, two knuckles, all the knuckles. Matthew V., your fella did the job clean. Ice for both of them and a juice box for the Bedards, on me.",
+    "shoresy": "Jeannot fed Bauer a full tasting menu of knuckles and 68 percent of the internet scored it his way. Bauer threw like he was trying to pull-start a lawnmower in January. Brenden Q., your defenceman got goon-ed in public and you will still brag about the five PIM. 9 out of 10, five for fighting, five more for Bauer forgetting which end of the fist goes forward.",
+    "goon": "Sorry, fellas, that was a beauty. Mr. Jeannot fights for carter hart hate club and Mr. Bauer fights for mentally bedarded, so Jordan M. gets bragging rights and Brenden Q. gets a hug from me. Majors count in the Cup, so both teams got paid. Mr. Bauer just got paid a little harder. Sorry, bud.",
     "undercard": [
       {
-        "title": "Carrick vs. Wilson: One Second In",
-        "date": "Thursday, November 19, 2026",
-        "line": "Sam Carrick vs. Tom Wilson, Sabres vs. Capitals, 1st period 0:01. Wilson took 96 percent, Carrick 4, rating 5.19 from 27 votes. Jared S. collects off Sean F.",
-        "url": "https://www.youtube.com/watch?v=5notlBCwlyo",
-        "shoresy": "One second into the game. Sean F. sent Carrick off the opening draw to go get his face rearranged by the top projected guy on the ICE Enforcers roster. Four percent. Jared S. owns the policeman, Sean owns the paperwork. Eight out of ten, five for fighting and five for terrible life choices."
+        "title": "Nikishin vs. Kleven",
+        "date": "Saturday, November 28, 2026",
+        "line": "Ottawa vs. Carolina, 2:07 into the 1st. Nikishin (Richard Bobby) took 95 percent of the vote over Kleven (All Pro Toews Suckers).",
+        "url": "https://www.youtube.com/watch?v=4wMaaj3JVyI",
+        "shoresy": "Kleven got zero percent. Zero. Even his mom voted draw. Nic M. owns the only plug in the league who lost a poll to nobody. 8 out of 10."
       },
       {
-        "title": "Schenn vs. Chiarot: Tom Cashes Again",
-        "date": "Saturday, November 21, 2026",
-        "line": "Brayden Schenn vs. Ben Chiarot, Islanders vs. Red Wings, 2nd period 19:47. Schenn took 89 percent, Chiarot 11, rating 4.84 from 19 votes. Tom O. over Richard J., and Tom also had Foligno go with Luke Schenn the same night.",
-        "url": "https://www.youtube.com/watch?v=0yJmNiIuoMA",
-        "shoresy": "Tom O. had two guys scrap on one Saturday, Schenn and Foligno, which is either a fantasy strategy or a cry for help. Richard J. watched Chiarot take 11 percent with thirteen seconds left in the period. Seven out of ten, two minutes for Richard bringing a blueliner to a centre fight."
+        "title": "Melanson vs. Frederic",
+        "date": "Saturday, November 28, 2026",
+        "line": "Edmonton vs. Seattle, 1:06 into the 3rd. Melanson (Anger issues inc) 60 percent, Frederic (Chicago Bedards) 32.",
+        "url": "https://www.youtube.com/watch?v=31APN4CQYA0",
+        "shoresy": "Frederic went back to the Bedards bench with a souvenir and a limp ego. Michael G., your guy lost the vote by 28 points in the third period of a Saturday game. 6 out of 10, two minutes for decorating the ice."
       }
     ],
     "image": null
