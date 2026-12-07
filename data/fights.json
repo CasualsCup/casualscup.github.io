@@ -1,48 +1,48 @@
 {
   "_source": "Fight facts from the HockeyFights.com 2026-27 regular season fight log (fan votes and ratings as read 2026-10-14); ownership from ESPN league 1867179300 rosters read 2026-10-14. Video links are the YouTube clips embedded on each HockeyFights fight page.",
   "fightOfTheWeek": {
-    "week": "10",
-    "title": "Jeannot vs. Bauer: The Nine-Point-Oh Tilly",
-    "date": "Wednesday, November 25, 2026",
-    "game": "Winnipeg Jets vs. Boston Bruins",
-    "when": "1st Period, 10:49",
+    "week": "11",
+    "title": "Deslauriers vs. Gudbranson: Same Time Next Period",
+    "date": "Thursday, December 3, 2026",
+    "game": "Columbus Blue Jackets vs. Carolina Hurricanes",
+    "when": "2nd Period, 12:24 (and again in the 3rd, 14:05)",
     "fighters": [
       {
-        "name": "Tanner Jeannot",
-        "nhl": "Boston Bruins",
-        "pos": "LW",
-        "owner": "carter hart hate club"
+        "name": "Nicolas Deslauriers",
+        "nhl": "Carolina Hurricanes",
+        "pos": "RW",
+        "owner": "mentally bedarded"
       },
       {
-        "name": "Tyrel Bauer",
-        "nhl": "Winnipeg Jets",
-        "pos": "D",
-        "owner": "mentally bedarded"
+        "name": "Erik Gudbranson",
+        "nhl": "Columbus Blue Jackets",
+        "pos": "-",
+        "owner": "unowned"
       }
     ],
-    "vote": "Jeannot 68%, Bauer 15%, draw 16%. Rated 9.07 from 182 votes, the best tilly of the week by a mile.",
+    "vote": "Deslauriers 44%, Gudbranson 34%, draw 23%. Rated 7.3 from 110 votes. The 3rd period rematch went Deslauriers 75%.",
     "videos": [
       {
-        "label": "Bauer vs. Jeannot on YouTube",
-        "url": "https://www.youtube.com/watch?v=riHaUK1fPCU"
+        "label": "Watch it on YouTube",
+        "url": "https://www.youtube.com/watch?v=k5yCOntLYt4"
       }
     ],
-    "shoresy": "Jeannot fed Bauer a full tasting menu of knuckles and 68 percent of the internet scored it his way. Bauer threw like he was trying to pull-start a lawnmower in January. Brenden Q., your defenceman got goon-ed in public and you will still brag about the five PIM. 9 out of 10, five for fighting, five more for Bauer forgetting which end of the fist goes forward.",
-    "goon": "Sorry, fellas, that was a beauty. Mr. Jeannot fights for carter hart hate club and Mr. Bauer fights for mentally bedarded, so Jordan M. gets bragging rights and Brenden Q. gets a hug from me. Majors count in the Cup, so both teams got paid. Mr. Bauer just got paid a little harder. Sorry, bud.",
+    "shoresy": "Deslauriers dropped the mitts with Gudbranson in the second, then booked the same bud for the third like a dentist with one patient. Brenden Q. got four tilts out of three guys this week: Deslauriers twice, Bauer, Anderson. That roster isn't a hockey team, it's a goon farm with a Wi-Fi password. Most action Brenden's seen since draft night. Nine out of ten. Five for fighting, five more for fighting the same guy, game misconduct for gooning that hard on a Thursday.",
+    "goon": "Mr. Deslauriers and Mr. Gudbranson went in the second, thought it over in the box, and decided they weren't done. That's commitment, buds. Sorry, Erik. Mentally bedarded had four fights from three fellas this week, one for each knuckle and the thumb. I'm proud of you, Brenden. I'm also a little scared of you.",
     "undercard": [
       {
-        "title": "Nikishin vs. Kleven",
-        "date": "Saturday, November 28, 2026",
-        "line": "Ottawa vs. Carolina, 2:07 into the 1st. Nikishin (Richard Bobby) took 95 percent of the vote over Kleven (All Pro Toews Suckers).",
-        "url": "https://www.youtube.com/watch?v=4wMaaj3JVyI",
-        "shoresy": "Kleven got zero percent. Zero. Even his mom voted draw. Nic M. owns the only plug in the league who lost a poll to nobody. 8 out of 10."
+        "title": "Boucher vs. Bauer",
+        "date": "Monday, November 30, 2026",
+        "line": "Chicago Blackhawks vs. Winnipeg Jets, 1st period, 0:19. Bauer (mentally bedarded) took the vote 89% to 6%, rated 7.35 from 81 votes, the top score of the week.",
+        "url": "https://www.youtube.com/watch?v=Shw0xD2waOE",
+        "shoresy": "Nineteen seconds in. Bauer fights faster than Brenden sets a lineup. Back to back weeks on this card, bud, we are going to start charging you rent. Eight out of ten."
       },
       {
-        "title": "Melanson vs. Frederic",
-        "date": "Saturday, November 28, 2026",
-        "line": "Edmonton vs. Seattle, 1:06 into the 3rd. Melanson (Anger issues inc) 60 percent, Frederic (Chicago Bedards) 32.",
-        "url": "https://www.youtube.com/watch?v=31APN4CQYA0",
-        "shoresy": "Frederic went back to the Bedards bench with a souvenir and a limp ego. Michael G., your guy lost the vote by 28 points in the third period of a Saturday game. 6 out of 10, two minutes for decorating the ice."
+        "title": "Sabourin vs. Arber Xhekaj",
+        "date": "Wednesday, December 2, 2026",
+        "line": "Tampa Bay Lightning vs. Montreal Canadiens, 1st period, 4:31. Xhekaj (carter hart hate club) won the vote 76% to 14%, rated 6.67 from 102 votes. Florian Xhekaj, also on carter hart hate club, went with Lucas Mercuri three minutes later.",
+        "url": "https://www.youtube.com/watch?v=H7t7SOZC4Jg",
+        "shoresy": "Two Xhekajs, one period, one owner. Jordan M. drafted a roster like he was picking a bar fight, and somehow he is 16 and 4. Seven out of ten, two minutes for unsportsmanlike stacking."
       }
     ],
     "image": null
