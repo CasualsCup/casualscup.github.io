@@ -1,48 +1,48 @@
 {
   "_source": "Fight facts from the HockeyFights.com 2026-27 regular season fight log (fan votes and ratings as read 2026-10-14); ownership from ESPN league 1867179300 rosters read 2026-10-14. Video links are the YouTube clips embedded on each HockeyFights fight page.",
   "fightOfTheWeek": {
-    "week": "11",
-    "title": "Deslauriers vs. Gudbranson: Same Time Next Period",
-    "date": "Thursday, December 3, 2026",
-    "game": "Columbus Blue Jackets vs. Carolina Hurricanes",
-    "when": "2nd Period, 12:24 (and again in the 3rd, 14:05)",
+    "week": "12",
+    "title": "Farabee vs. Brayden Schenn: Toews Suckers Meet the Anger Issues",
+    "date": "Thursday, December 10, 2026",
+    "game": "Calgary Flames vs. New York Islanders",
+    "when": "2nd Period, 12:28",
     "fighters": [
       {
-        "name": "Nicolas Deslauriers",
-        "nhl": "Carolina Hurricanes",
-        "pos": "RW",
-        "owner": "mentally bedarded"
+        "name": "Joel Farabee",
+        "nhl": "Calgary Flames",
+        "pos": "LW",
+        "owner": "All Pro Toews Suckers"
       },
       {
-        "name": "Erik Gudbranson",
-        "nhl": "Columbus Blue Jackets",
-        "pos": "-",
-        "owner": "unowned"
+        "name": "Brayden Schenn",
+        "nhl": "New York Islanders",
+        "pos": "C",
+        "owner": "Anger issues inc"
       }
     ],
-    "vote": "Deslauriers 44%, Gudbranson 34%, draw 23%. Rated 7.3 from 110 votes. The 3rd period rematch went Deslauriers 75%.",
+    "vote": "Brayden Schenn 100%, Joel Farabee 0%, Draw 0%. Rated 5.48 from 23 votes.",
     "videos": [
       {
-        "label": "Watch it on YouTube",
-        "url": "https://www.youtube.com/watch?v=k5yCOntLYt4"
+        "label": "Joel Farabee vs. Brayden Schenn",
+        "url": "https://www.youtube.com/watch?v=o_sZpTNdq4Q"
       }
     ],
-    "shoresy": "Deslauriers dropped the mitts with Gudbranson in the second, then booked the same bud for the third like a dentist with one patient. Brenden Q. got four tilts out of three guys this week: Deslauriers twice, Bauer, Anderson. That roster isn't a hockey team, it's a goon farm with a Wi-Fi password. Most action Brenden's seen since draft night. Nine out of ten. Five for fighting, five more for fighting the same guy, game misconduct for gooning that hard on a Thursday.",
-    "goon": "Mr. Deslauriers and Mr. Gudbranson went in the second, thought it over in the box, and decided they weren't done. That's commitment, buds. Sorry, Erik. Mentally bedarded had four fights from three fellas this week, one for each knuckle and the thumb. I'm proud of you, Brenden. I'm also a little scared of you.",
+    "shoresy": "One hundred percent of the vote. Not ninety-nine, bud, a clean hundred. Farabee went looking for a dance partner and found the bouncer. Nic M. owns a winger who got blanked by every voter on the internet, and Tom O. owns the guy who did the blanking, which tracks for a 21-1 team. Two minutes for asking. Chirp rating: 8 out of 10.",
+    "goon": "That was a fair one and I respect both fellas for squaring up. Mr. Schenn won every single vote, which I did not know was possible. Mr. Farabee, you showed up, and showing up counts, sorry bud. Anger issues inc gets the PIM and the bragging. I counted it on my knuckles and ran out of knuckles.",
     "undercard": [
       {
-        "title": "Boucher vs. Bauer",
-        "date": "Monday, November 30, 2026",
-        "line": "Chicago Blackhawks vs. Winnipeg Jets, 1st period, 0:19. Bauer (mentally bedarded) took the vote 89% to 6%, rated 7.35 from 81 votes, the top score of the week.",
-        "url": "https://www.youtube.com/watch?v=Shw0xD2waOE",
-        "shoresy": "Nineteen seconds in. Bauer fights faster than Brenden sets a lineup. Back to back weeks on this card, bud, we are going to start charging you rent. Eight out of ten."
+        "title": "Luke Schenn vs. Samuel Helenius",
+        "date": "Saturday, December 12, 2026",
+        "line": "Vancouver Canucks vs. Los Angeles Kings, 3rd Period, 12:44. Luke Schenn (ICE Enforcers) took 96% of the vote. Rated 6.12, best of the week.",
+        "url": "https://www.youtube.com/watch?v=2K70_py75s8",
+        "shoresy": "Top-rated tilly of the week and Jared S. gets the PIM off a guy he probably forgot he rostered. Helenius fought three times in two nights and still found the wrong Schenn. 7 out of 10."
       },
       {
-        "title": "Sabourin vs. Arber Xhekaj",
-        "date": "Wednesday, December 2, 2026",
-        "line": "Tampa Bay Lightning vs. Montreal Canadiens, 1st period, 4:31. Xhekaj (carter hart hate club) won the vote 76% to 14%, rated 6.67 from 102 votes. Florian Xhekaj, also on carter hart hate club, went with Lucas Mercuri three minutes later.",
-        "url": "https://www.youtube.com/watch?v=H7t7SOZC4Jg",
-        "shoresy": "Two Xhekajs, one period, one owner. Jordan M. drafted a roster like he was picking a bar fight, and somehow he is 16 and 4. Seven out of ten, two minutes for unsportsmanlike stacking."
+        "title": "Jeff Malott vs. Josh Anderson",
+        "date": "Thursday, December 10, 2026",
+        "line": "Anaheim Ducks vs. Montreal Canadiens, 1st Period, 1:25. Both rostered: Malott for carter hart hate club, Anderson for mentally bedarded. Anderson took 56%.",
+        "url": "https://www.youtube.com/watch?v=xMWIuSA5imk",
+        "shoresy": "Jordan M. versus Brenden Q. by proxy, 85 seconds in, before anybody even finished their pregame pint. Anderson wins it and bedarded keeps the bragging rights. Malott, you dropped the mitts like they were wet, bud. 6 out of 10."
       }
     ],
     "image": null

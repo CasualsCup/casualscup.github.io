@@ -1,9 +1,9 @@
 {
   "league": "The Casuals Cup -violence league",
   "season": "2026-27",
-  "builtAt": "2026-12-07T19:14:04.620Z",
+  "builtAt": "2026-12-14T16:30:51.755Z",
   "matchupPeriodCount": 23,
-  "currentMatchupPeriod": 11,
+  "currentMatchupPeriod": 12,
   "teams": [
     {
       "id": 1,
@@ -25,7 +25,7 @@
           "name": "Vincent Trocheck",
           "pos": "C",
           "team": "UTA",
-          "slot": "C",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 563.2
         },
@@ -33,7 +33,7 @@
           "name": "Ilya Sorokin",
           "pos": "G",
           "team": "NYI",
-          "slot": "G",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 372.2
         },
@@ -41,7 +41,7 @@
           "name": "Dylan Cozens",
           "pos": "C",
           "team": "Ott",
-          "slot": "RW",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 538.8
         },
@@ -49,8 +49,8 @@
           "name": "Yakov Trenin",
           "pos": "LW",
           "team": "Min",
-          "slot": "BE",
-          "status": "DAY_TO_DAY",
+          "slot": "IR",
+          "status": "INJURY_RESERVE",
           "proj": 508.9
         },
         {
@@ -89,24 +89,16 @@
           "name": "A.J. Greer",
           "pos": "LW",
           "team": "Ana",
-          "slot": "BE",
-          "status": "ACTIVE",
-          "proj": 447.8
-        },
-        {
-          "name": "Emil Heineman",
-          "pos": "LW",
-          "team": "NYI",
           "slot": "F",
           "status": "ACTIVE",
-          "proj": 402.6
+          "proj": 447.8
         },
         {
           "name": "Garnet Hathaway",
           "pos": "RW",
           "team": "Fla",
-          "slot": "IR",
-          "status": "OUT",
+          "slot": "BE",
+          "status": "ACTIVE",
           "proj": 0
         },
         {
@@ -114,14 +106,6 @@
           "pos": "D",
           "team": "Ana",
           "slot": "D",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Marcus Foligno",
-          "pos": "RW",
-          "team": "Min",
-          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -137,7 +121,7 @@
           "name": "Valeri Nichushkin",
           "pos": "RW",
           "team": "CBJ",
-          "slot": "UTIL",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 347
         },
@@ -146,7 +130,7 @@
           "pos": "D",
           "team": "Mon",
           "slot": "BE",
-          "status": "INJURY_RESERVE",
+          "status": "ACTIVE",
           "proj": 313.3
         },
         {
@@ -161,7 +145,7 @@
           "name": "Jacob Melanson",
           "pos": "RW",
           "team": "Sea",
-          "slot": "F",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -185,7 +169,7 @@
           "name": "Jakub Dobes",
           "pos": "G",
           "team": "Mon",
-          "slot": "BE",
+          "slot": "G",
           "status": "ACTIVE",
           "proj": 283.2
         },
@@ -204,6 +188,22 @@
           "slot": "F",
           "status": "ACTIVE",
           "proj": 337.8
+        },
+        {
+          "name": "Rasmus Dahlin",
+          "pos": "D",
+          "team": "Buf",
+          "slot": "UTIL",
+          "status": "ACTIVE",
+          "proj": 442.5
+        },
+        {
+          "name": "Sam O'Reilly",
+          "pos": "RW",
+          "team": "TB",
+          "slot": "BE",
+          "status": "INJURY_RESERVE",
+          "proj": 0
         }
       ],
       "violence": {
@@ -220,34 +220,34 @@
       },
       "projStandard": {
         "rank": 3,
-        "pts": 7184.6
+        "pts": 7224.5
       },
       "record": {
-        "wins": 19,
+        "wins": 21,
         "losses": 1,
         "ties": 0,
-        "pointsFor": 3169.9,
-        "pointsAgainst": 2129.8,
+        "pointsFor": 3524.9,
+        "pointsAgainst": 2300.9,
         "streakType": "WIN",
-        "streakLength": 18,
+        "streakLength": 20,
         "gamesBack": 0,
-        "waiverRank": 19
+        "waiverRank": 17
       },
       "standingsRank": 1,
       "pointsSplit": {
         "season": {
-          "league": 3177.5500000000006,
-          "standard": 854.8,
-          "bonus": 2322.750000000001
+          "league": 3524.900000000001,
+          "standard": 939.0999999999998,
+          "bonus": 2585.800000000001
         },
         "week": {
-          "league": 7.65,
-          "standard": 1.9,
-          "bonus": 5.75,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -272,15 +272,15 @@
           "pos": "LW",
           "team": "Min",
           "slot": "F",
-          "status": "ACTIVE",
+          "status": "INJURY_RESERVE",
           "proj": 467.9
         },
         {
           "name": "Brock Nelson",
           "pos": "C",
           "team": "Col",
-          "slot": "C",
-          "status": "ACTIVE",
+          "slot": "F",
+          "status": "DAY_TO_DAY",
           "proj": 377.2
         },
         {
@@ -295,7 +295,7 @@
           "name": "Adam Fantilli",
           "pos": "C",
           "team": "CBJ",
-          "slot": "F",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 432.1
         },
@@ -303,7 +303,7 @@
           "name": "Jordan Kyrou",
           "pos": "RW",
           "team": "Wsh",
-          "slot": "F",
+          "slot": "BE",
           "status": "INJURY_RESERVE",
           "proj": 298.8
         },
@@ -311,8 +311,8 @@
           "name": "Jake DeBrusk",
           "pos": "RW",
           "team": "Van",
-          "slot": "F",
-          "status": "OUT",
+          "slot": "UTIL",
+          "status": "INJURY_RESERVE",
           "proj": 333.6
         },
         {
@@ -327,7 +327,7 @@
           "name": "Mikael Granlund",
           "pos": "C",
           "team": "Ana",
-          "slot": "F",
+          "slot": "LW",
           "status": "ACTIVE",
           "proj": 323.2
         },
@@ -391,7 +391,7 @@
           "name": "Ilya Mikheyev",
           "pos": "LW",
           "team": "TB",
-          "slot": "LW",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 206.7
         },
@@ -423,7 +423,7 @@
           "name": "Victor Olofsson",
           "pos": "RW",
           "team": "VGK",
-          "slot": "UTIL",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -431,7 +431,7 @@
           "name": "Beck Malenstyn",
           "pos": "LW",
           "team": "Buf",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -461,31 +461,31 @@
         "pts": 5478.4
       },
       "record": {
-        "wins": 3,
+        "wins": 5,
         "losses": 17,
         "ties": 0,
-        "pointsFor": 2009.65,
-        "pointsAgainst": 2339.4999999999995,
-        "streakType": "LOSS",
-        "streakLength": 10,
+        "pointsFor": 2242.65,
+        "pointsAgainst": 2535.1499999999996,
+        "streakType": "WIN",
+        "streakLength": 1,
         "gamesBack": 16,
         "waiverRank": 3
       },
-      "standingsRank": 15,
+      "standingsRank": 14,
       "pointsSplit": {
         "season": {
-          "league": 2011.1000000000001,
-          "standard": 725.0000000000002,
-          "bonus": 1286.1
+          "league": 2242.65,
+          "standard": 810.4000000000003,
+          "bonus": 1432.2499999999998
         },
         "week": {
-          "league": 1.45,
-          "standard": 0.2,
-          "bonus": 1.25,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -526,7 +526,7 @@
           "pos": "C",
           "team": "Van",
           "slot": "F",
-          "status": "INJURY_RESERVE",
+          "status": "ACTIVE",
           "proj": 370.7
         },
         {
@@ -590,7 +590,7 @@
           "pos": "LW",
           "team": "Tor",
           "slot": "F",
-          "status": "DAY_TO_DAY",
+          "status": "ACTIVE",
           "proj": 256.1
         },
         {
@@ -630,7 +630,7 @@
           "pos": "D",
           "team": "Wsh",
           "slot": "IR",
-          "status": "INJURY_RESERVE",
+          "status": "ACTIVE",
           "proj": 186.4
         },
         {
@@ -703,35 +703,35 @@
         "pts": 5715
       },
       "projStandard": {
-        "rank": 10,
+        "rank": 11,
         "pts": 6143.3
       },
       "record": {
         "wins": 2,
-        "losses": 18,
+        "losses": 20,
         "ties": 0,
-        "pointsFor": 1883.35,
-        "pointsAgainst": 2570.15,
+        "pointsFor": 2079,
+        "pointsAgainst": 2803.55,
         "streakType": "LOSS",
-        "streakLength": 6,
-        "gamesBack": 17,
-        "waiverRank": 15
+        "streakLength": 7,
+        "gamesBack": 19,
+        "waiverRank": 13
       },
       "standingsRank": 19,
       "pointsSplit": {
         "season": {
-          "league": 1883.6,
-          "standard": 790,
-          "bonus": 1093.6
+          "league": 2079.0000000000005,
+          "standard": 861.9000000000001,
+          "bonus": 1217.1000000000004
         },
         "week": {
-          "league": 0.25,
-          "standard": 0.5,
-          "bonus": -0.25,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -771,7 +771,7 @@
           "name": "Timo Meier",
           "pos": "LW",
           "team": "NJ",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 412.7
         },
@@ -779,7 +779,7 @@
           "name": "Bo Horvat",
           "pos": "C",
           "team": "NYI",
-          "slot": "F",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 379.4
         },
@@ -787,7 +787,7 @@
           "name": "Tomas Hertl",
           "pos": "C",
           "team": "VGK",
-          "slot": "C",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 418.8
         },
@@ -811,15 +811,15 @@
           "name": "Mark Stone",
           "pos": "RW",
           "team": "VGK",
-          "slot": "BE",
-          "status": "DAY_TO_DAY",
+          "slot": "F",
+          "status": "ACTIVE",
           "proj": 325.3
         },
         {
           "name": "Evgeni Malkin",
           "pos": "C",
           "team": "Pit",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 355.1
         },
@@ -848,18 +848,10 @@
           "proj": 209.8
         },
         {
-          "name": "Mattias Samuelsson",
-          "pos": "D",
-          "team": "Buf",
-          "slot": "D",
-          "status": "INJURY_RESERVE",
-          "proj": 317.9
-        },
-        {
           "name": "Connor McMichael",
           "pos": "C",
           "team": "StL",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 276.2
         },
@@ -875,7 +867,7 @@
           "name": "Alex Nedeljkovic",
           "pos": "G",
           "team": "SJ",
-          "slot": "BE",
+          "slot": "G",
           "status": "ACTIVE",
           "proj": 222.4
         },
@@ -891,7 +883,7 @@
           "name": "Michael DiPietro",
           "pos": "G",
           "team": "Bos",
-          "slot": "G",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -899,22 +891,6 @@
           "name": "Arseny Gritsyuk",
           "pos": "RW",
           "team": "NJ",
-          "slot": "F",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Pavel Buchnevich",
-          "pos": "RW",
-          "team": "StL",
-          "slot": "BE",
-          "status": "DAY_TO_DAY",
-          "proj": 294.1
-        },
-        {
-          "name": "Matvei Gridin",
-          "pos": "RW",
-          "team": "Cgy",
           "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
@@ -923,9 +899,33 @@
           "name": "Connor Brown",
           "pos": "RW",
           "team": "NJ",
-          "slot": "RW",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 216.6
+        },
+        {
+          "name": "Maxim Shabanov",
+          "pos": "RW",
+          "team": "Min",
+          "slot": "F",
+          "status": "ACTIVE",
+          "proj": 0
+        },
+        {
+          "name": "Quinton Byfield",
+          "pos": "C",
+          "team": "LA",
+          "slot": "BE",
+          "status": "DAY_TO_DAY",
+          "proj": 363.6
+        },
+        {
+          "name": "Jonathan Lekkerimaki",
+          "pos": "RW",
+          "team": "Van",
+          "slot": "RW",
+          "status": "ACTIVE",
+          "proj": 0
         }
       ],
       "violence": {
@@ -941,35 +941,35 @@
         "pts": 6057
       },
       "projStandard": {
-        "rank": 5,
-        "pts": 6651.1
+        "rank": 6,
+        "pts": 6402.7
       },
       "record": {
-        "wins": 13,
+        "wins": 15,
         "losses": 7,
         "ties": 0,
-        "pointsFor": 2506.5000000000005,
-        "pointsAgainst": 2325.7000000000003,
+        "pointsFor": 2812.7000000000003,
+        "pointsAgainst": 2489.9500000000003,
         "streakType": "WIN",
-        "streakLength": 1,
+        "streakLength": 2,
         "gamesBack": 6,
-        "waiverRank": 9
+        "waiverRank": 7
       },
-      "standingsRank": 8,
+      "standingsRank": 7,
       "pointsSplit": {
         "season": {
-          "league": 2507.45,
-          "standard": 943.4000000000003,
-          "bonus": 1564.0499999999995
+          "league": 2812.7,
+          "standard": 1061.3000000000004,
+          "bonus": 1751.3999999999994
         },
         "week": {
-          "league": 0.95,
-          "standard": 0.1,
-          "bonus": 0.85,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -993,7 +993,7 @@
           "name": "Logan Thompson",
           "pos": "G",
           "team": "Wsh",
-          "slot": "G",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 382.6
         },
@@ -1009,7 +1009,7 @@
           "name": "Mark Kastelic",
           "pos": "C",
           "team": "Bos",
-          "slot": "BE",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1025,7 +1025,7 @@
           "name": "Tanner Jeannot",
           "pos": "LW",
           "team": "Bos",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1041,14 +1041,6 @@
           "name": "Paul Cotter",
           "pos": "LW",
           "team": "Van",
-          "slot": "F",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Will Borgen",
-          "pos": "D",
-          "team": "Bos",
           "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
@@ -1057,7 +1049,7 @@
           "name": "William Carrier",
           "pos": "LW",
           "team": "Car",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1065,7 +1057,7 @@
           "name": "Adam Edstrom",
           "pos": "LW",
           "team": "Nsh",
-          "slot": "UTIL",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1073,7 +1065,7 @@
           "name": "Michael Brandsegg-Nygard",
           "pos": "RW",
           "team": "Det",
-          "slot": "RW",
+          "slot": "UTIL",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1081,7 +1073,7 @@
           "name": "Leevi Merilainen",
           "pos": "G",
           "team": "Van",
-          "slot": "G",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1089,8 +1081,8 @@
           "name": "Tim Washe",
           "pos": "C",
           "team": "Ana",
-          "slot": "C",
-          "status": "DAY_TO_DAY",
+          "slot": "BE",
+          "status": "INJURY_RESERVE",
           "proj": 0
         },
         {
@@ -1104,15 +1096,7 @@
         {
           "name": "Braden Schneider",
           "pos": "D",
-          "team": "NYR",
-          "slot": "D",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Connor Murphy",
-          "pos": "D",
-          "team": "Edm",
+          "team": "Buf",
           "slot": "D",
           "status": "ACTIVE",
           "proj": 0
@@ -1137,7 +1121,7 @@
           "name": "Ross Colton",
           "pos": "LW",
           "team": "Nsh",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1145,7 +1129,7 @@
           "name": "Florian Xhekaj",
           "pos": "LW",
           "team": "Mon",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1158,12 +1142,28 @@
           "proj": 0
         },
         {
-          "name": "Nick Cousins",
+          "name": "Jason Robertson",
           "pos": "LW",
-          "team": "Ott",
+          "team": "Dal",
           "slot": "F",
           "status": "ACTIVE",
+          "proj": 491.9
+        },
+        {
+          "name": "Adam Lowry",
+          "pos": "C",
+          "team": "Wpg",
+          "slot": "C",
+          "status": "ACTIVE",
           "proj": 0
+        },
+        {
+          "name": "Aaron Ekblad",
+          "pos": "D",
+          "team": "Fla",
+          "slot": "D",
+          "status": "ACTIVE",
+          "proj": 255.6
         }
       ],
       "violence": {
@@ -1180,34 +1180,34 @@
       },
       "projStandard": {
         "rank": 20,
-        "pts": 1333.5
+        "pts": 2081
       },
       "record": {
-        "wins": 16,
+        "wins": 18,
         "losses": 4,
         "ties": 0,
-        "pointsFor": 2717.65,
-        "pointsAgainst": 2240.35,
+        "pointsFor": 3046.65,
+        "pointsAgainst": 2483.5499999999997,
         "streakType": "WIN",
-        "streakLength": 2,
+        "streakLength": 3,
         "gamesBack": 3,
-        "waiverRank": 8
+        "waiverRank": 20
       },
       "standingsRank": 6,
       "pointsSplit": {
         "season": {
-          "league": 2717.6499999999996,
-          "standard": 700.9999999999997,
-          "bonus": 2016.65
+          "league": 3046.6499999999996,
+          "standard": 790.0999999999996,
+          "bonus": 2256.55
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -1232,7 +1232,7 @@
           "pos": "RW",
           "team": "Phi",
           "slot": "RW",
-          "status": "ACTIVE",
+          "status": "DAY_TO_DAY",
           "proj": 0
         },
         {
@@ -1400,7 +1400,7 @@
           "pos": "D",
           "team": "Mon",
           "slot": "D",
-          "status": "DAY_TO_DAY",
+          "status": "INJURY_RESERVE",
           "proj": 0
         }
       ],
@@ -1422,30 +1422,30 @@
       },
       "record": {
         "wins": 3,
-        "losses": 17,
+        "losses": 19,
         "ties": 0,
-        "pointsFor": 1783.9000000000003,
-        "pointsAgainst": 2167.5,
+        "pointsFor": 1907.7500000000002,
+        "pointsAgainst": 2402.3,
         "streakType": "LOSS",
-        "streakLength": 11,
-        "gamesBack": 16,
-        "waiverRank": 12
+        "streakLength": 13,
+        "gamesBack": 18,
+        "waiverRank": 10
       },
       "standingsRank": 17,
       "pointsSplit": {
         "season": {
-          "league": 1783.9,
-          "standard": 609.9000000000003,
-          "bonus": 1173.9999999999998
+          "league": 1907.7500000000002,
+          "standard": 653.1000000000005,
+          "bonus": 1254.6499999999996
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -1462,7 +1462,7 @@
           "pos": "RW",
           "team": "TB",
           "slot": "F",
-          "status": "OUT",
+          "status": "DAY_TO_DAY",
           "proj": 565
         },
         {
@@ -1477,7 +1477,7 @@
           "name": "Adrian Kempe",
           "pos": "RW",
           "team": "LA",
-          "slot": "F",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 501
         },
@@ -1493,7 +1493,7 @@
           "name": "Pavel Dorofeyev",
           "pos": "RW",
           "team": "NYR",
-          "slot": "LW",
+          "slot": "UTIL",
           "status": "INJURY_RESERVE",
           "proj": 363.3
         },
@@ -1509,7 +1509,7 @@
           "name": "Jeremy Swayman",
           "pos": "G",
           "team": "Bos",
-          "slot": "BE",
+          "slot": "G",
           "status": "ACTIVE",
           "proj": 372
         },
@@ -1517,7 +1517,7 @@
           "name": "Rickard Rakell",
           "pos": "RW",
           "team": "Pit",
-          "slot": "F",
+          "slot": "LW",
           "status": "ACTIVE",
           "proj": 354.5
         },
@@ -1542,7 +1542,7 @@
           "pos": "D",
           "team": "VGK",
           "slot": "BE",
-          "status": "INJURY_RESERVE",
+          "status": "ACTIVE",
           "proj": 222.7
         },
         {
@@ -1565,7 +1565,7 @@
           "name": "Morgan Frost",
           "pos": "C",
           "team": "Cgy",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 282.9
         },
@@ -1589,7 +1589,7 @@
           "name": "Noah Cates",
           "pos": "C",
           "team": "Phi",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 316.1
         },
@@ -1597,7 +1597,7 @@
           "name": "Sean Couturier",
           "pos": "C",
           "team": "Phi",
-          "slot": "UTIL",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 276.9
         },
@@ -1605,7 +1605,7 @@
           "name": "Simon Holmstrom",
           "pos": "RW",
           "team": "NYI",
-          "slot": "RW",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 220.2
         },
@@ -1629,7 +1629,7 @@
           "name": "Dylan Garand",
           "pos": "G",
           "team": "NYR",
-          "slot": "G",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 201
         },
@@ -1645,7 +1645,7 @@
           "name": "Robert Thomas",
           "pos": "C",
           "team": "StL",
-          "slot": "C",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 316.1
         }
@@ -1663,35 +1663,35 @@
         "pts": 6054
       },
       "projStandard": {
-        "rank": 2,
+        "rank": 1,
         "pts": 7357.9
       },
       "record": {
-        "wins": 13,
+        "wins": 15,
         "losses": 7,
         "ties": 0,
-        "pointsFor": 2273.2,
-        "pointsAgainst": 2185.9,
-        "streakType": "LOSS",
+        "pointsFor": 2508.45,
+        "pointsAgainst": 2310.85,
+        "streakType": "WIN",
         "streakLength": 1,
         "gamesBack": 6,
-        "waiverRank": 14
+        "waiverRank": 12
       },
-      "standingsRank": 9,
+      "standingsRank": 8,
       "pointsSplit": {
         "season": {
-          "league": 2273.4,
-          "standard": 895.3000000000002,
-          "bonus": 1378.1
+          "league": 2508.45,
+          "standard": 984.3000000000001,
+          "bonus": 1524.1499999999996
         },
         "week": {
-          "league": 0.2,
-          "standard": 0.1,
-          "bonus": 0.1,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -1707,8 +1707,8 @@
           "name": "David Pastrnak",
           "pos": "RW",
           "team": "Bos",
-          "slot": "IR",
-          "status": "ACTIVE",
+          "slot": "F",
+          "status": "INJURY_RESERVE",
           "proj": 549.5
         },
         {
@@ -1723,7 +1723,7 @@
           "name": "Sebastian Aho",
           "pos": "C",
           "team": "Car",
-          "slot": "C",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 436.1
         },
@@ -1731,7 +1731,7 @@
           "name": "Drake Batherson",
           "pos": "RW",
           "team": "Ott",
-          "slot": "F",
+          "slot": "LW",
           "status": "ACTIVE",
           "proj": 462.2
         },
@@ -1747,7 +1747,7 @@
           "name": "Jacob Markstrom",
           "pos": "G",
           "team": "Fla",
-          "slot": "BE",
+          "slot": "G",
           "status": "ACTIVE",
           "proj": 252
         },
@@ -1763,15 +1763,7 @@
           "name": "Nicolas Deslauriers",
           "pos": "RW",
           "team": "Car",
-          "slot": "RW",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Tyrel Bauer",
-          "pos": "D",
-          "team": "Wpg",
-          "slot": "D",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1787,7 +1779,7 @@
           "name": "Anthony Stolarz",
           "pos": "G",
           "team": "Tor",
-          "slot": "G",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1803,14 +1795,6 @@
           "name": "Scott Laughton",
           "pos": "C",
           "team": "LA",
-          "slot": "UTIL",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Zack MacEwen",
-          "pos": "C",
-          "team": "Tor",
           "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
@@ -1818,8 +1802,8 @@
         {
           "name": "Andreas Englund",
           "pos": "D",
-          "team": "Det",
-          "slot": "BE",
+          "team": "Cgy",
+          "slot": "D",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1827,7 +1811,7 @@
           "name": "Josh Anderson",
           "pos": "RW",
           "team": "Mon",
-          "slot": "F",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1851,7 +1835,7 @@
           "name": "Victor Eklund",
           "pos": "LW",
           "team": "NYI",
-          "slot": "LW",
+          "slot": "UTIL",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1875,7 +1859,7 @@
           "name": "Morgan Barron",
           "pos": "C",
           "team": "Wpg",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1883,7 +1867,7 @@
           "name": "Jiri Kulich",
           "pos": "C",
           "team": "Buf",
-          "slot": "BE",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -1892,8 +1876,24 @@
           "pos": "D",
           "team": "Chi",
           "slot": "BE",
-          "status": "SUSPENSION",
+          "status": "ACTIVE",
           "proj": 0
+        },
+        {
+          "name": "Matt Duchene",
+          "pos": "C",
+          "team": "Dal",
+          "slot": "IR",
+          "status": "INJURY_RESERVE",
+          "proj": 348
+        },
+        {
+          "name": "Mario Ferraro",
+          "pos": "D",
+          "team": "Wpg",
+          "slot": "BE",
+          "status": "ACTIVE",
+          "proj": 292.3
         }
       ],
       "violence": {
@@ -1910,34 +1910,34 @@
       },
       "projStandard": {
         "rank": 19,
-        "pts": 2931.4
+        "pts": 3571.7
       },
       "record": {
-        "wins": 16,
+        "wins": 18,
         "losses": 4,
         "ties": 0,
-        "pointsFor": 2788.4,
-        "pointsAgainst": 2256.4,
+        "pointsFor": 3068.9500000000003,
+        "pointsAgainst": 2433.1000000000004,
         "streakType": "WIN",
-        "streakLength": 9,
+        "streakLength": 10,
         "gamesBack": 3,
-        "waiverRank": 17
+        "waiverRank": 15
       },
       "standingsRank": 5,
       "pointsSplit": {
         "season": {
-          "league": 2789.399999999999,
-          "standard": 900.4,
-          "bonus": 1888.999999999999
+          "league": 3068.9499999999994,
+          "standard": 975.5,
+          "bonus": 2093.4499999999994
         },
         "week": {
-          "league": 1,
-          "standard": 0.1,
-          "bonus": 0.9,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -1966,14 +1966,6 @@
           "proj": 489.9
         },
         {
-          "name": "Rasmus Dahlin",
-          "pos": "D",
-          "team": "Buf",
-          "slot": "D",
-          "status": "ACTIVE",
-          "proj": 442.5
-        },
-        {
           "name": "Dylan Guenther",
           "pos": "RW",
           "team": "UTA",
@@ -1985,7 +1977,7 @@
           "name": "Mathew Barzal",
           "pos": "C",
           "team": "NYI",
-          "slot": "F",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 324.5
         },
@@ -1993,7 +1985,7 @@
           "name": "Jack Quinn",
           "pos": "RW",
           "team": "Buf",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 267.1
         },
@@ -2033,24 +2025,16 @@
           "name": "Joel Farabee",
           "pos": "LW",
           "team": "Cgy",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 287.6
-        },
-        {
-          "name": "Adam Lowry",
-          "pos": "C",
-          "team": "Wpg",
-          "slot": "F",
-          "status": "ACTIVE",
-          "proj": 0
         },
         {
           "name": "Brett Howden",
           "pos": "C",
           "team": "VGK",
           "slot": "BE",
-          "status": "ACTIVE",
+          "status": "DAY_TO_DAY",
           "proj": 0
         },
         {
@@ -2097,15 +2081,15 @@
           "name": "Anthony Cirelli",
           "pos": "C",
           "team": "TB",
-          "slot": "C",
-          "status": "OUT",
+          "slot": "BE",
+          "status": "DAY_TO_DAY",
           "proj": 327.1
         },
         {
           "name": "Judd Caulfield",
           "pos": "RW",
           "team": "Ana",
-          "slot": "UTIL",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -2113,7 +2097,7 @@
           "name": "Ryker Evans",
           "pos": "D",
           "team": "Sea",
-          "slot": "BE",
+          "slot": "D",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -2129,7 +2113,23 @@
           "name": "Stian Solberg",
           "pos": "D",
           "team": "Ana",
+          "slot": "UTIL",
+          "status": "ACTIVE",
+          "proj": 0
+        },
+        {
+          "name": "Emil Heineman",
+          "pos": "LW",
+          "team": "NYI",
           "slot": "BE",
+          "status": "ACTIVE",
+          "proj": 402.6
+        },
+        {
+          "name": "Marcus Foligno",
+          "pos": "RW",
+          "team": "Min",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         }
@@ -2148,34 +2148,34 @@
       },
       "projStandard": {
         "rank": 18,
-        "pts": 4090.8
+        "pts": 4050.9
       },
       "record": {
-        "wins": 12,
+        "wins": 14,
         "losses": 8,
         "ties": 0,
-        "pointsFor": 2353.1,
-        "pointsAgainst": 2273.2999999999997,
+        "pointsFor": 2630.2,
+        "pointsAgainst": 2469.2,
         "streakType": "WIN",
-        "streakLength": 3,
+        "streakLength": 4,
         "gamesBack": 7,
-        "waiverRank": 20
+        "waiverRank": 18
       },
       "standingsRank": 10,
       "pointsSplit": {
         "season": {
-          "league": 2356.35,
-          "standard": 852.5999999999998,
-          "bonus": 1503.75
+          "league": 2630.2,
+          "standard": 938.2999999999997,
+          "bonus": 1691.9
         },
         "week": {
-          "league": 3.25,
-          "standard": 2.2,
-          "bonus": 1.0499999999999998,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -2320,7 +2320,7 @@
           "pos": "C",
           "team": "NJ",
           "slot": "F",
-          "status": "ACTIVE",
+          "status": "DAY_TO_DAY",
           "proj": 257.5
         },
         {
@@ -2385,35 +2385,35 @@
         "pts": 5924
       },
       "projStandard": {
-        "rank": 8,
+        "rank": 7,
         "pts": 6382.2
       },
       "record": {
         "wins": 5,
-        "losses": 15,
+        "losses": 17,
         "ties": 0,
-        "pointsFor": 2014.6499999999999,
-        "pointsAgainst": 2163,
+        "pointsFor": 2186.35,
+        "pointsAgainst": 2517.9500000000003,
         "streakType": "LOSS",
-        "streakLength": 3,
-        "gamesBack": 14,
+        "streakLength": 4,
+        "gamesBack": 16,
         "waiverRank": 2
       },
-      "standingsRank": 14,
+      "standingsRank": 15,
       "pointsSplit": {
         "season": {
-          "league": 2014.6499999999994,
-          "standard": 794,
-          "bonus": 1220.6499999999994
+          "league": 2186.3499999999995,
+          "standard": 873.3,
+          "bonus": 1313.0499999999995
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -2429,7 +2429,7 @@
           "name": "Macklin Celebrini",
           "pos": "C",
           "team": "SJ",
-          "slot": "C",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 501.5
         },
@@ -2437,7 +2437,7 @@
           "name": "Artemi Panarin",
           "pos": "LW",
           "team": "LA",
-          "slot": "UTIL",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 401
         },
@@ -2445,7 +2445,7 @@
           "name": "Cutter Gauthier",
           "pos": "LW",
           "team": "Ana",
-          "slot": "F",
+          "slot": "LW",
           "status": "ACTIVE",
           "proj": 404.7
         },
@@ -2493,7 +2493,7 @@
           "name": "Dan Vladar",
           "pos": "G",
           "team": "Phi",
-          "slot": "G",
+          "slot": "BE",
           "status": "INJURY_RESERVE",
           "proj": 285.6
         },
@@ -2501,7 +2501,7 @@
           "name": "Sergei Bobrovsky",
           "pos": "G",
           "team": "Tor",
-          "slot": "BE",
+          "slot": "G",
           "status": "ACTIVE",
           "proj": 290.6
         },
@@ -2509,7 +2509,7 @@
           "name": "Jonathan Marchessault",
           "pos": "RW",
           "team": "Nsh",
-          "slot": "RW",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 370.5
         },
@@ -2517,7 +2517,7 @@
           "name": "Elias Lindholm",
           "pos": "C",
           "team": "Bos",
-          "slot": "F",
+          "slot": "C",
           "status": "INJURY_RESERVE",
           "proj": 310.9
         },
@@ -2525,7 +2525,7 @@
           "name": "JJ Peterka",
           "pos": "RW",
           "team": "Bos",
-          "slot": "BE",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 290.3
         },
@@ -2549,7 +2549,7 @@
           "name": "Teuvo Teravainen",
           "pos": "LW",
           "team": "Chi",
-          "slot": "LW",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 227.8
         },
@@ -2557,7 +2557,7 @@
           "name": "Christian Dvorak",
           "pos": "C",
           "team": "Phi",
-          "slot": "BE",
+          "slot": "UTIL",
           "status": "ACTIVE",
           "proj": 247.4
         },
@@ -2565,7 +2565,7 @@
           "name": "Emmitt Finnie",
           "pos": "LW",
           "team": "Det",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 282.9
         },
@@ -2581,7 +2581,7 @@
           "name": "Justin Brazeau",
           "pos": "RW",
           "team": "Pit",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 254.7
         },
@@ -2613,8 +2613,8 @@
           "name": "Nick Robertson",
           "pos": "LW",
           "team": "Pit",
-          "slot": "F",
-          "status": "INJURY_RESERVE",
+          "slot": "BE",
+          "status": "ACTIVE",
           "proj": 0
         }
       ],
@@ -2631,35 +2631,35 @@
         "pts": 5246
       },
       "projStandard": {
-        "rank": 7,
+        "rank": 5,
         "pts": 6475
       },
       "record": {
         "wins": 9,
-        "losses": 11,
+        "losses": 13,
         "ties": 0,
-        "pointsFor": 2152.3999999999996,
-        "pointsAgainst": 2349.45,
+        "pointsFor": 2351.95,
+        "pointsAgainst": 2739.7,
         "streakType": "LOSS",
-        "streakLength": 2,
-        "gamesBack": 10,
-        "waiverRank": 13
+        "streakLength": 3,
+        "gamesBack": 12,
+        "waiverRank": 11
       },
       "standingsRank": 11,
       "pointsSplit": {
         "season": {
-          "league": 2152.4,
-          "standard": 711.1000000000001,
-          "bonus": 1441.3
+          "league": 2351.95,
+          "standard": 771.3000000000002,
+          "bonus": 1580.6499999999996
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -2683,7 +2683,7 @@
           "name": "Tage Thompson",
           "pos": "C",
           "team": "Buf",
-          "slot": "C",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 476.5
         },
@@ -2707,7 +2707,7 @@
           "name": "Alex Laferriere",
           "pos": "RW",
           "team": "LA",
-          "slot": "F",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 461.9
         },
@@ -2715,7 +2715,7 @@
           "name": "Mathieu Olivier",
           "pos": "RW",
           "team": "CBJ",
-          "slot": "F",
+          "slot": "RW",
           "status": "INJURY_RESERVE",
           "proj": 458.5
         },
@@ -2723,7 +2723,7 @@
           "name": "Vasily Podkolzin",
           "pos": "RW",
           "team": "Edm",
-          "slot": "F",
+          "slot": "LW",
           "status": "ACTIVE",
           "proj": 433.7
         },
@@ -2756,7 +2756,7 @@
           "pos": "D",
           "team": "NYI",
           "slot": "D",
-          "status": "OUT",
+          "status": "ACTIVE",
           "proj": 0
         },
         {
@@ -2779,7 +2779,7 @@
           "name": "Josh Doan",
           "pos": "RW",
           "team": "Buf",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 286.7
         },
@@ -2787,15 +2787,15 @@
           "name": "Mason Marchment",
           "pos": "LW",
           "team": "SJ",
-          "slot": "LW",
-          "status": "DAY_TO_DAY",
+          "slot": "F",
+          "status": "ACTIVE",
           "proj": 335.1
         },
         {
           "name": "Ben Chiarot",
           "pos": "D",
           "team": "Det",
-          "slot": "BE",
+          "slot": "UTIL",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -2851,7 +2851,7 @@
           "name": "Michael Amadio",
           "pos": "RW",
           "team": "Ott",
-          "slot": "RW",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 257.6
         },
@@ -2859,7 +2859,7 @@
           "name": "Pierre-Luc Dubois",
           "pos": "C",
           "team": "Wsh",
-          "slot": "UTIL",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 333.5
         }
@@ -2881,31 +2881,31 @@
         "pts": 5900.9
       },
       "record": {
-        "wins": 18,
-        "losses": 2,
+        "wins": 19,
+        "losses": 3,
         "ties": 0,
-        "pointsFor": 2811.1999999999994,
-        "pointsAgainst": 2048.35,
+        "pointsFor": 3055.4999999999995,
+        "pointsAgainst": 2377.85,
         "streakType": "WIN",
-        "streakLength": 6,
-        "gamesBack": 1,
+        "streakLength": 7,
+        "gamesBack": 2,
         "waiverRank": 1
       },
       "standingsRank": 3,
       "pointsSplit": {
         "season": {
-          "league": 2813.2000000000003,
-          "standard": 859.7,
-          "bonus": 1953.5000000000002
+          "league": 3055.5,
+          "standard": 944.3,
+          "bonus": 2111.2
         },
         "week": {
-          "league": 2,
-          "standard": 1,
-          "bonus": 1,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -2954,7 +2954,7 @@
           "pos": "C",
           "team": "UTA",
           "slot": "RW",
-          "status": "INJURY_RESERVE",
+          "status": "ACTIVE",
           "proj": 357.5
         },
         {
@@ -2962,7 +2962,7 @@
           "pos": "LW",
           "team": "Car",
           "slot": "F",
-          "status": "DAY_TO_DAY",
+          "status": "ACTIVE",
           "proj": 339.1
         },
         {
@@ -3018,7 +3018,7 @@
           "pos": "LW",
           "team": "Ana",
           "slot": "F",
-          "status": "ACTIVE",
+          "status": "OUT",
           "proj": 246
         },
         {
@@ -3120,30 +3120,30 @@
       },
       "record": {
         "wins": 8,
-        "losses": 12,
+        "losses": 14,
         "ties": 0,
-        "pointsFor": 2135.55,
-        "pointsAgainst": 2204.9,
-        "streakType": "WIN",
+        "pointsFor": 2311.65,
+        "pointsAgainst": 2486.05,
+        "streakType": "LOSS",
         "streakLength": 1,
-        "gamesBack": 11,
-        "waiverRank": 7
+        "gamesBack": 13,
+        "waiverRank": 6
       },
       "standingsRank": 12,
       "pointsSplit": {
         "season": {
-          "league": 2135.550000000001,
-          "standard": 851.0000000000001,
-          "bonus": 1284.550000000001
+          "league": 2311.6500000000015,
+          "standard": 922.1000000000001,
+          "bonus": 1389.5500000000013
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -3353,35 +3353,35 @@
         "pts": 5559
       },
       "projStandard": {
-        "rank": 11,
+        "rank": 12,
         "pts": 6137.4
       },
       "record": {
-        "wins": 3,
-        "losses": 17,
+        "wins": 4,
+        "losses": 18,
         "ties": 0,
-        "pointsFor": 1864.4000000000003,
-        "pointsAgainst": 2163.85,
-        "streakType": "WIN",
+        "pointsFor": 2068.05,
+        "pointsAgainst": 2331.8,
+        "streakType": "LOSS",
         "streakLength": 1,
-        "gamesBack": 16,
-        "waiverRank": 6
+        "gamesBack": 17,
+        "waiverRank": 5
       },
       "standingsRank": 16,
       "pointsSplit": {
         "season": {
-          "league": 1864.8000000000002,
-          "standard": 748.5000000000002,
-          "bonus": 1116.3
+          "league": 2068.05,
+          "standard": 830.2,
+          "bonus": 1237.8500000000001
         },
         "week": {
-          "league": 0.4,
-          "standard": 0.2,
-          "bonus": 0.2,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -3393,14 +3393,6 @@
       "logo": "img/logos/18.png",
       "abbrev": "GOO",
       "roster": [
-        {
-          "name": "Jason Robertson",
-          "pos": "LW",
-          "team": "Dal",
-          "slot": "LW",
-          "status": "ACTIVE",
-          "proj": 491.9
-        },
         {
           "name": "Moritz Seider",
           "pos": "D",
@@ -3542,7 +3534,7 @@
           "pos": "LW",
           "team": "Wpg",
           "slot": "BE",
-          "status": "ACTIVE",
+          "status": "DAY_TO_DAY",
           "proj": 263.3
         },
         {
@@ -3576,6 +3568,14 @@
           "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
+        },
+        {
+          "name": "Will Borgen",
+          "pos": "D",
+          "team": "Bos",
+          "slot": "BE",
+          "status": "ACTIVE",
+          "proj": 0
         }
       ],
       "violence": {
@@ -3591,35 +3591,35 @@
         "pts": 6020
       },
       "projStandard": {
-        "rank": 6,
-        "pts": 6640.6
+        "rank": 10,
+        "pts": 6148.7
       },
       "record": {
         "wins": 0,
-        "losses": 20,
+        "losses": 22,
         "ties": 0,
-        "pointsFor": 1712.8999999999999,
-        "pointsAgainst": 2618.7499999999995,
+        "pointsFor": 1917.5,
+        "pointsAgainst": 2852.3499999999995,
         "streakType": "LOSS",
-        "streakLength": 20,
-        "gamesBack": 19,
-        "waiverRank": 11
+        "streakLength": 22,
+        "gamesBack": 21,
+        "waiverRank": 9
       },
       "standingsRank": 20,
       "pointsSplit": {
         "season": {
-          "league": 1713.6000000000004,
-          "standard": 607.1000000000003,
-          "bonus": 1106.5
+          "league": 1917.5000000000005,
+          "standard": 687.9000000000002,
+          "bonus": 1229.6000000000004
         },
         "week": {
-          "league": 0.7,
-          "standard": 1.1,
-          "bonus": -0.40000000000000013,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -3652,7 +3652,7 @@
           "pos": "D",
           "team": "Bos",
           "slot": "D",
-          "status": "ACTIVE",
+          "status": "INJURY_RESERVE",
           "proj": 462.5
         },
         {
@@ -3667,7 +3667,7 @@
           "name": "Jack McBain",
           "pos": "C",
           "team": "UTA",
-          "slot": "F",
+          "slot": "C",
           "status": "ACTIVE",
           "proj": 485.3
         },
@@ -3675,7 +3675,7 @@
           "name": "Lawson Crouse",
           "pos": "RW",
           "team": "UTA",
-          "slot": "F",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 449.7
         },
@@ -3691,25 +3691,9 @@
           "name": "Bobby McMann",
           "pos": "LW",
           "team": "Sea",
-          "slot": "BE",
-          "status": "INJURY_RESERVE",
+          "slot": "F",
+          "status": "ACTIVE",
           "proj": 422.4
-        },
-        {
-          "name": "Eeli Tolvanen",
-          "pos": "LW",
-          "team": "NYR",
-          "slot": "RW",
-          "status": "ACTIVE",
-          "proj": 419.1
-        },
-        {
-          "name": "Lukas Dostal",
-          "pos": "G",
-          "team": "Ana",
-          "slot": "BE",
-          "status": "ACTIVE",
-          "proj": 289.2
         },
         {
           "name": "Ivan Barbashev",
@@ -3723,7 +3707,7 @@
           "name": "Parker Kelly",
           "pos": "LW",
           "team": "Col",
-          "slot": "LW",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 374.4
         },
@@ -3731,7 +3715,7 @@
           "name": "Martin Fehervary",
           "pos": "D",
           "team": "Wsh",
-          "slot": "D",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 286.9
         },
@@ -3747,7 +3731,7 @@
           "name": "Jamie Benn",
           "pos": "LW",
           "team": "Dal",
-          "slot": "UTIL",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 331.8
         },
@@ -3763,7 +3747,7 @@
           "name": "Alexandre Carrier",
           "pos": "D",
           "team": "Mon",
-          "slot": "BE",
+          "slot": "D",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -3771,7 +3755,7 @@
           "name": "Jean-Gabriel Pageau",
           "pos": "C",
           "team": "NYI",
-          "slot": "C",
+          "slot": "UTIL",
           "status": "ACTIVE",
           "proj": 290.4
         },
@@ -3808,12 +3792,28 @@
           "proj": 164.2
         },
         {
-          "name": "Oliver Ekman-Larsson",
+          "name": "Jason Zucker",
+          "pos": "LW",
+          "team": "Buf",
+          "slot": "LW",
+          "status": "ACTIVE",
+          "proj": 315.4
+        },
+        {
+          "name": "Connor Murphy",
           "pos": "D",
-          "team": "Tor",
+          "team": "Edm",
           "slot": "D",
           "status": "ACTIVE",
-          "proj": 294.5
+          "proj": 0
+        },
+        {
+          "name": "Nico Daws",
+          "pos": "G",
+          "team": "Wpg",
+          "slot": "BE",
+          "status": "ACTIVE",
+          "proj": 0
         }
       ],
       "violence": {
@@ -3829,35 +3829,35 @@
         "pts": 6896
       },
       "projStandard": {
-        "rank": 1,
-        "pts": 7973.1
+        "rank": 2,
+        "pts": 7285.7
       },
       "record": {
-        "wins": 17,
+        "wins": 19,
         "losses": 3,
         "ties": 0,
-        "pointsFor": 2664.2,
-        "pointsAgainst": 2324.6000000000004,
+        "pointsFor": 2897.7999999999997,
+        "pointsAgainst": 2528.8,
         "streakType": "WIN",
-        "streakLength": 4,
+        "streakLength": 5,
         "gamesBack": 2,
-        "waiverRank": 16
+        "waiverRank": 14
       },
       "standingsRank": 4,
       "pointsSplit": {
         "season": {
-          "league": 2670.7,
-          "standard": 797.9999999999999,
-          "bonus": 1872.6999999999998
+          "league": 2897.8,
+          "standard": 865.8,
+          "bonus": 2032.0000000000002
         },
         "week": {
-          "league": 6.5,
-          "standard": 1.2000000000000002,
-          "bonus": 5.3,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -3913,7 +3913,7 @@
           "name": "Will Smith",
           "pos": "RW",
           "team": "SJ",
-          "slot": "F",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 275.3
         },
@@ -3945,7 +3945,7 @@
           "name": "Simon Benoit",
           "pos": "D",
           "team": "Phi",
-          "slot": "D",
+          "slot": "BE",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -3977,7 +3977,7 @@
           "name": "Anton Frondell",
           "pos": "C",
           "team": "Chi",
-          "slot": "BE",
+          "slot": "F",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -3985,7 +3985,7 @@
           "name": "Brandon Carlo",
           "pos": "D",
           "team": "StL",
-          "slot": "BE",
+          "slot": "D",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -4080,30 +4080,30 @@
       },
       "record": {
         "wins": 14,
-        "losses": 6,
+        "losses": 8,
         "ties": 0,
-        "pointsFor": 2572.7500000000005,
-        "pointsAgainst": 2468.7000000000003,
+        "pointsFor": 2740.3000000000006,
+        "pointsAgainst": 2671.7000000000003,
         "streakType": "LOSS",
-        "streakLength": 1,
-        "gamesBack": 5,
-        "waiverRank": 18
+        "streakLength": 2,
+        "gamesBack": 7,
+        "waiverRank": 16
       },
-      "standingsRank": 7,
+      "standingsRank": 9,
       "pointsSplit": {
         "season": {
-          "league": 2574.4500000000003,
-          "standard": 901.5000000000002,
-          "bonus": 1672.95
+          "league": 2740.3000000000006,
+          "standard": 945.3000000000002,
+          "bonus": 1795.0000000000005
         },
         "week": {
-          "league": 1.7,
-          "standard": 1.1,
-          "bonus": 0.5999999999999999,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -4232,7 +4232,7 @@
           "pos": "LW",
           "team": "Mon",
           "slot": "F",
-          "status": "OUT",
+          "status": "ACTIVE",
           "proj": 317.7
         },
         {
@@ -4325,31 +4325,31 @@
         "pts": 6798.5
       },
       "record": {
-        "wins": 19,
+        "wins": 21,
         "losses": 1,
         "ties": 0,
-        "pointsFor": 2797.95,
-        "pointsAgainst": 2188.85,
+        "pointsFor": 3188.6,
+        "pointsAgainst": 2388.6,
         "streakType": "WIN",
-        "streakLength": 15,
+        "streakLength": 17,
         "gamesBack": 0,
         "waiverRank": 4
       },
       "standingsRank": 2,
       "pointsSplit": {
         "season": {
-          "league": 2797.9500000000003,
-          "standard": 917.9999999999997,
-          "bonus": 1879.9500000000007
+          "league": 3188.6000000000004,
+          "standard": 1047.9999999999998,
+          "bonus": 2140.6000000000004
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -4373,7 +4373,7 @@
           "name": "Zach Hyman",
           "pos": "RW",
           "team": "Edm",
-          "slot": "RW",
+          "slot": "BE",
           "status": "INJURY_RESERVE",
           "proj": 491.3
         },
@@ -4382,7 +4382,7 @@
           "pos": "LW",
           "team": "Car",
           "slot": "F",
-          "status": "DAY_TO_DAY",
+          "status": "ACTIVE",
           "proj": 499.6
         },
         {
@@ -4422,7 +4422,7 @@
           "pos": "G",
           "team": "Det",
           "slot": "G",
-          "status": "ACTIVE",
+          "status": "DAY_TO_DAY",
           "proj": 330.6
         },
         {
@@ -4498,22 +4498,6 @@
           "proj": 186
         },
         {
-          "name": "Josh Gorges",
-          "pos": "D",
-          "team": "Buf",
-          "slot": "D",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
-          "name": "Mark Giordano",
-          "pos": "D",
-          "team": "FA",
-          "slot": "D",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
           "name": "Ivar Stenberg",
           "pos": "LW",
           "team": "SJ",
@@ -4522,18 +4506,10 @@
           "proj": 170.8
         },
         {
-          "name": "Joel Ward",
-          "pos": "RW",
-          "team": "SJ",
-          "slot": "BE",
-          "status": "ACTIVE",
-          "proj": 0
-        },
-        {
           "name": "Ryan Reaves",
           "pos": "RW",
           "team": "FA",
-          "slot": "BE",
+          "slot": "RW",
           "status": "ACTIVE",
           "proj": 0
         },
@@ -4544,6 +4520,30 @@
           "slot": "G",
           "status": "ACTIVE",
           "proj": 0
+        },
+        {
+          "name": "Jamie Drysdale",
+          "pos": "D",
+          "team": "Phi",
+          "slot": "D",
+          "status": "ACTIVE",
+          "proj": 0
+        },
+        {
+          "name": "Jonas Brodin",
+          "pos": "D",
+          "team": "Min",
+          "slot": "D",
+          "status": "DAY_TO_DAY",
+          "proj": 0
+        },
+        {
+          "name": "Mattias Samuelsson",
+          "pos": "D",
+          "team": "Buf",
+          "slot": "BE",
+          "status": "INJURY_RESERVE",
+          "proj": 317.9
         }
       ],
       "violence": {
@@ -4559,35 +4559,35 @@
         "pts": 5626
       },
       "projStandard": {
-        "rank": 13,
-        "pts": 5983.2
+        "rank": 8,
+        "pts": 6301.1
       },
       "record": {
         "wins": 3,
-        "losses": 17,
+        "losses": 19,
         "ties": 0,
-        "pointsFor": 1711,
-        "pointsAgainst": 2359.95,
+        "pointsFor": 1874.85,
+        "pointsAgainst": 2666.1499999999996,
         "streakType": "LOSS",
-        "streakLength": 8,
-        "gamesBack": 16,
-        "waiverRank": 5
+        "streakLength": 9,
+        "gamesBack": 18,
+        "waiverRank": 19
       },
       "standingsRank": 18,
       "pointsSplit": {
         "season": {
-          "league": 1717.0500000000006,
-          "standard": 603.4000000000001,
-          "bonus": 1113.6500000000005
+          "league": 1874.8500000000004,
+          "standard": 660.0000000000001,
+          "bonus": 1214.8500000000004
         },
         "week": {
-          "league": 6.050000000000001,
-          "standard": 2.4000000000000004,
-          "bonus": 3.6500000000000004,
-          "period": 11,
+          "league": 0,
+          "standard": 0,
+          "bonus": 0,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     },
@@ -4604,7 +4604,7 @@
           "pos": "RW",
           "team": "Fla",
           "slot": "RW",
-          "status": "ACTIVE",
+          "status": "DAY_TO_DAY",
           "proj": 535.9
         },
         {
@@ -4724,7 +4724,7 @@
           "pos": "G",
           "team": "Sea",
           "slot": "G",
-          "status": "INJURY_RESERVE",
+          "status": "ACTIVE",
           "proj": 186
         },
         {
@@ -4738,7 +4738,7 @@
         {
           "name": "Ryan McLeod",
           "pos": "C",
-          "team": "Buf",
+          "team": "NYR",
           "slot": "UTIL",
           "status": "ACTIVE",
           "proj": 238.3
@@ -4797,305 +4797,305 @@
         "pts": 5666
       },
       "projStandard": {
-        "rank": 12,
+        "rank": 13,
         "pts": 5997
       },
       "record": {
         "wins": 7,
-        "losses": 13,
+        "losses": 15,
         "ties": 0,
-        "pointsFor": 2055.85,
-        "pointsAgainst": 2599.5,
+        "pointsFor": 2251.75,
+        "pointsAgainst": 2876.0499999999997,
         "streakType": "LOSS",
-        "streakLength": 1,
-        "gamesBack": 12,
-        "waiverRank": 10
+        "streakLength": 2,
+        "gamesBack": 14,
+        "waiverRank": 8
       },
       "standingsRank": 13,
       "pointsSplit": {
         "season": {
-          "league": 2055.850000000001,
-          "standard": 756.7999999999998,
-          "bonus": 1299.050000000001
+          "league": 2251.7500000000014,
+          "standard": 839.1999999999998,
+          "bonus": 1412.5500000000015
         },
         "week": {
           "league": 0,
           "standard": 0,
           "bonus": 0,
-          "period": 11,
+          "period": 12,
           "days": 1
         },
-        "asOf": "2026-12-07T19:14:08.142Z",
+        "asOf": "2026-12-14T16:30:55.570Z",
         "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues"
       }
     }
   ],
   "matchups": [
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 10,
-        "teamName": "mentally bedarded",
-        "manager": "Brenden Q.",
-        "abbrev": "BBC",
-        "projected": 163.8,
-        "actual": 0,
-        "leagueProjected": 235.7558261833047,
-        "winProb": 0.7693334312686958
-      },
-      "away": {
-        "teamId": 15,
-        "teamName": "Will's Wild Team",
-        "manager": "Will M.",
-        "abbrev": "WWT",
-        "projected": 427.1,
-        "actual": 0,
-        "leagueProjected": 210.59583257324152,
-        "winProb": 0.2306665687313042
-      },
-      "winner": "UNDECIDED",
-      "projMethod": "season-pace",
-      "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
-    },
-    {
-      "matchupPeriodId": 11,
-      "week": 11,
-      "home": {
-        "teamId": 12,
-        "teamName": "Swahili James",
-        "manager": "Matt D.",
-        "abbrev": "SJ",
-        "projected": 452,
-        "actual": 0,
-        "leagueProjected": 225.46116286253036,
-        "winProb": 0.000059504344384175845
-      },
-      "away": {
         "teamId": 1,
         "teamName": "Anger issues inc",
         "manager": "Tom O.",
         "abbrev": "SOS",
-        "projected": 410.6,
+        "projected": 478,
         "actual": 0,
-        "leagueProjected": 377.62190261343954,
-        "winProb": 0.9999404956556158
+        "leagueProjected": 385.3793876426759,
+        "winProb": 0.9986566842777469
+      },
+      "away": {
+        "teamId": 10,
+        "teamName": "mentally bedarded",
+        "manager": "Brenden Q.",
+        "abbrev": "BBC",
+        "projected": 244.3,
+        "actual": 0,
+        "leagueProjected": 267.0431511534446,
+        "winProb": 0.0013433157222531023
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 23,
-        "teamName": "Young Stroker’s Body Snatchers",
-        "manager": "Sean F.",
-        "abbrev": "YSBS",
-        "projected": 422.4,
-        "actual": 0,
-        "leagueProjected": 215.4787844624333,
-        "winProb": 0.6607432741638726
-      },
-      "away": {
         "teamId": 11,
         "teamName": "All Pro Toews Suckers",
         "manager": "Nic M.",
         "abbrev": "NNT",
-        "projected": 294.1,
+        "projected": 252.8,
         "actual": 0,
-        "leagueProjected": 201.35804538501523,
-        "winProb": 0.3392567258361274
+        "leagueProjected": 285.2490496131499,
+        "winProb": 0.6589536970662201
+      },
+      "away": {
+        "teamId": 12,
+        "teamName": "Swahili James",
+        "manager": "Matt D.",
+        "abbrev": "SJ",
+        "projected": 489.6,
+        "actual": 0,
+        "leagueProjected": 268.9262807773879,
+        "winProb": 0.3410463029337799
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 6,
-        "teamName": "The Mobile Leprechauns",
-        "manager": "Joe D.",
-        "abbrev": "LEP",
-        "projected": 425.6,
-        "actual": 0,
-        "leagueProjected": 263.7394467747823,
-        "winProb": 0.8546781899334885
-      },
-      "away": {
         "teamId": 22,
         "teamName": "Goontown Gaitors",
         "manager": "Robert K.",
         "abbrev": "GG",
-        "projected": 409.4,
+        "projected": 402.5,
         "actual": 0,
-        "leagueProjected": 222.4476233659788,
-        "winProb": 0.14532181006651146
+        "leagueProjected": 248.52051832185188,
+        "winProb": 0.45854832265065026
+      },
+      "away": {
+        "teamId": 23,
+        "teamName": "Young Stroker’s Body Snatchers",
+        "manager": "Sean F.",
+        "abbrev": "YSBS",
+        "projected": 457.6,
+        "actual": 0,
+        "leagueProjected": 252.61511612668752,
+        "winProb": 0.5414516773493497
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 4,
-        "teamName": "Fridge Cigarettes",
-        "manager": "Greg M.",
-        "abbrev": "FGC",
-        "projected": 336.7,
-        "actual": 0,
-        "leagueProjected": 228.1453588912271,
-        "winProb": 0.8325139401941529
-      },
-      "away": {
         "teamId": 5,
         "teamName": "Tyler's Talented Team",
         "manager": "Tyler K.",
         "abbrev": "TTT",
-        "projected": 401.9,
+        "projected": 435.4,
         "actual": 0,
-        "leagueProjected": 194.78926240802647,
-        "winProb": 0.16748605980584708
+        "leagueProjected": 247.3693278306267,
+        "winProb": 0.14075163102752342
+      },
+      "away": {
+        "teamId": 6,
+        "teamName": "The Mobile Leprechauns",
+        "manager": "Joe D.",
+        "abbrev": "LEP",
+        "projected": 421.2,
+        "actual": 0,
+        "leagueProjected": 290.11504295922055,
+        "winProb": 0.8592483689724766
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 21,
-        "teamName": "ICE Enforcers",
-        "manager": "Jared S.",
-        "abbrev": "ICE",
-        "projected": 445.9,
-        "actual": 0,
-        "leagueProjected": 308.97231467653995,
-        "winProb": 0.9926392618785523
-      },
-      "away": {
         "teamId": 13,
         "teamName": "Pancakes",
         "manager": "Benjamin H.",
         "abbrev": "PAn",
-        "projected": 377.4,
+        "projected": 437.4,
         "actual": 0,
-        "leagueProjected": 216.64601401047855,
-        "winProb": 0.007360738121447663
+        "leagueProjected": 240.07188272509725,
+        "winProb": 0.7426937369315099
+      },
+      "away": {
+        "teamId": 4,
+        "teamName": "Fridge Cigarettes",
+        "manager": "Greg M.",
+        "abbrev": "FGC",
+        "projected": 339.8,
+        "actual": 0,
+        "leagueProjected": 216.6868385264954,
+        "winProb": 0.25730626306849014
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 8,
-        "teamName": "Ray Lewis Killed a Guy",
-        "manager": "Joe M.",
-        "abbrev": "RIP",
-        "projected": 283.7,
-        "actual": 0,
-        "leagueProjected": 259.71753481949935,
-        "winProb": 0.7275881213944074
-      },
-      "away": {
         "teamId": 9,
         "teamName": "Team Tenis",
         "manager": "Michael S.",
         "abbrev": "TEN",
-        "projected": 425.4,
+        "projected": 477.9,
         "actual": 0,
-        "leagueProjected": 236.94969882921592,
-        "winProb": 0.2724118786055926
+        "leagueProjected": 304.09698597793806,
+        "winProb": 0.20333337334614582
+      },
+      "away": {
+        "teamId": 21,
+        "teamName": "ICE Enforcers",
+        "manager": "Jared S.",
+        "abbrev": "ICE",
+        "projected": 483.1,
+        "actual": 0,
+        "leagueProjected": 338.64857504969507,
+        "winProb": 0.7966666266538542
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 14,
-        "teamName": "Richard Bobby",
-        "manager": "Richard J.",
-        "abbrev": "BTA",
-        "projected": 373.4,
-        "actual": 0,
-        "leagueProjected": 252.84718305894523,
-        "winProb": 0.17502673156432164
-      },
-      "away": {
         "teamId": 7,
         "teamName": "carter hart hate club",
         "manager": "Jordan M.",
         "abbrev": "CHHC",
-        "projected": 102.6,
+        "projected": 141.5,
         "actual": 0,
-        "leagueProjected": 283.85235384657085,
-        "winProb": 0.8249732684356783
+        "leagueProjected": 290.18119521742545,
+        "winProb": 0.2897660323318185
+      },
+      "away": {
+        "teamId": 8,
+        "teamName": "Ray Lewis Killed a Guy",
+        "manager": "Joe M.",
+        "abbrev": "RIP",
+        "projected": 307.3,
+        "actual": 0,
+        "leagueProjected": 311.3436903279104,
+        "winProb": 0.7102339676681815
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 20,
-        "teamName": "Chicago Bedards",
-        "manager": "Michael G.",
-        "abbrev": "TCB",
-        "projected": 229.3,
-        "actual": 0,
-        "leagueProjected": 201.85643557002064,
-        "winProb": 0.43955918905454117
-      },
-      "away": {
         "teamId": 17,
         "teamName": "Percocet Pucks",
         "manager": "Robert G.",
         "abbrev": "PP",
-        "projected": 412.8,
+        "projected": 447.2,
         "actual": 0,
-        "leagueProjected": 207.04283835794425,
-        "winProb": 0.5604408109454588
+        "leagueProjected": 229.61717741145756,
+        "winProb": 0.009071243503997017
+      },
+      "away": {
+        "teamId": 14,
+        "teamName": "Richard Bobby",
+        "manager": "Richard J.",
+        "abbrev": "BTA",
+        "projected": 380.6,
+        "actual": 0,
+        "leagueProjected": 319.7758861931857,
+        "winProb": 0.990928756496003
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
       "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
     },
     {
-      "matchupPeriodId": 11,
-      "week": 11,
+      "matchupPeriodId": 12,
+      "week": 12,
       "home": {
-        "teamId": 18,
-        "teamName": "0-16",
-        "manager": "Brennan M.",
-        "abbrev": "GOO",
-        "projected": 454.1,
-        "actual": 0,
-        "leagueProjected": 246.70048351300085,
-        "winProb": 0.16344889669973328
-      },
-      "away": {
         "teamId": 19,
         "teamName": "Something's Bruin",
         "manager": "Matthew V.",
         "abbrev": "SIB",
-        "projected": 504,
+        "projected": 496.5,
         "actual": 0,
-        "leagueProjected": 283.636257979684,
-        "winProb": 0.8365511033002667
+        "leagueProjected": 315.1933788286746,
+        "winProb": 0.9865388063213116
+      },
+      "away": {
+        "teamId": 20,
+        "teamName": "Chicago Bedards",
+        "manager": "Michael G.",
+        "abbrev": "TCB",
+        "projected": 225.5,
+        "actual": 0,
+        "leagueProjected": 231.7554310527773,
+        "winProb": 0.013461193678688366
+      },
+      "winner": "UNDECIDED",
+      "projMethod": "season-pace",
+      "oddsModel": "casuals-odds v2 (weekly period from probed map, live banked points, normal approx, Poisson events, daily best lineup)"
+    },
+    {
+      "matchupPeriodId": 12,
+      "week": 12,
+      "home": {
+        "teamId": 15,
+        "teamName": "Will's Wild Team",
+        "manager": "Will M.",
+        "abbrev": "WWT",
+        "projected": 462.7,
+        "actual": 0,
+        "leagueProjected": 240.54627597124016,
+        "winProb": 0.30619922618634254
+      },
+      "away": {
+        "teamId": 18,
+        "teamName": "0-16",
+        "manager": "Brennan M.",
+        "abbrev": "GOO",
+        "projected": 451,
+        "actual": 0,
+        "leagueProjected": 259.93686140085896,
+        "winProb": 0.6938007738136575
       },
       "winner": "UNDECIDED",
       "projMethod": "season-pace",
@@ -5103,7 +5103,7 @@
     }
   ],
   "pointsSplitMeta": {
-    "asOf": "2026-12-07T19:14:08.142Z",
+    "asOf": "2026-12-14T16:30:55.570Z",
     "standardSource": "ESPN league defaults \"FHL H2H Points\" (fhl 2027 leaguedefaults/2, scoringItems read live); matches the ESPN Pro H2H Points leagues",
     "standardWeights": {
       "1": 4,
@@ -5145,10 +5145,10 @@
     },
     "scoringPeriods": [
       1,
-      70
+      77
     ],
-    "currentMatchupPeriod": 11,
-    "teamDaysReconciled": 1400,
+    "currentMatchupPeriod": 12,
+    "teamDaysReconciled": 1540,
     "tolerance": 0.01,
     "statCorrectionTolerance": 1,
     "statCorrections": []
