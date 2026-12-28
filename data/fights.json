@@ -1,48 +1,48 @@
 {
   "_source": "Fight facts from the HockeyFights.com 2026-27 regular season fight log (fan votes and ratings as read 2026-10-14); ownership from ESPN league 1867179300 rosters read 2026-10-14. Video links are the YouTube clips embedded on each HockeyFights fight page.",
   "fightOfTheWeek": {
-    "week": "12",
-    "title": "Farabee vs. Brayden Schenn: Toews Suckers Meet the Anger Issues",
-    "date": "Thursday, December 10, 2026",
-    "game": "Calgary Flames vs. New York Islanders",
-    "when": "2nd Period, 12:28",
+    "week": "14",
+    "title": "Schenn vs. Kastelic: The Hate Club Comes for First Place",
+    "date": "Saturday, December 26, 2026",
+    "game": "New York Islanders vs. Boston Bruins",
+    "when": "1st Period, 4:32",
     "fighters": [
-      {
-        "name": "Joel Farabee",
-        "nhl": "Calgary Flames",
-        "pos": "LW",
-        "owner": "All Pro Toews Suckers"
-      },
       {
         "name": "Brayden Schenn",
         "nhl": "New York Islanders",
         "pos": "C",
         "owner": "Anger issues inc"
-      }
-    ],
-    "vote": "Brayden Schenn 100%, Joel Farabee 0%, Draw 0%. Rated 5.48 from 23 votes.",
-    "videos": [
-      {
-        "label": "Joel Farabee vs. Brayden Schenn",
-        "url": "https://www.youtube.com/watch?v=o_sZpTNdq4Q"
-      }
-    ],
-    "shoresy": "One hundred percent of the vote. Not ninety-nine, bud, a clean hundred. Farabee went looking for a dance partner and found the bouncer. Nic M. owns a winger who got blanked by every voter on the internet, and Tom O. owns the guy who did the blanking, which tracks for a 21-1 team. Two minutes for asking. Chirp rating: 8 out of 10.",
-    "goon": "That was a fair one and I respect both fellas for squaring up. Mr. Schenn won every single vote, which I did not know was possible. Mr. Farabee, you showed up, and showing up counts, sorry bud. Anger issues inc gets the PIM and the bragging. I counted it on my knuckles and ran out of knuckles.",
-    "undercard": [
-      {
-        "title": "Luke Schenn vs. Samuel Helenius",
-        "date": "Saturday, December 12, 2026",
-        "line": "Vancouver Canucks vs. Los Angeles Kings, 3rd Period, 12:44. Luke Schenn (ICE Enforcers) took 96% of the vote. Rated 6.12, best of the week.",
-        "url": "https://www.youtube.com/watch?v=2K70_py75s8",
-        "shoresy": "Top-rated tilly of the week and Jared S. gets the PIM off a guy he probably forgot he rostered. Helenius fought three times in two nights and still found the wrong Schenn. 7 out of 10."
       },
       {
-        "title": "Jeff Malott vs. Josh Anderson",
-        "date": "Thursday, December 10, 2026",
-        "line": "Anaheim Ducks vs. Montreal Canadiens, 1st Period, 1:25. Both rostered: Malott for carter hart hate club, Anderson for mentally bedarded. Anderson took 56%.",
-        "url": "https://www.youtube.com/watch?v=xMWIuSA5imk",
-        "shoresy": "Jordan M. versus Brenden Q. by proxy, 85 seconds in, before anybody even finished their pregame pint. Anderson wins it and bedarded keeps the bragging rights. Malott, you dropped the mitts like they were wet, bud. 6 out of 10."
+        "name": "Mark Kastelic",
+        "nhl": "Boston Bruins",
+        "pos": "C",
+        "owner": "carter hart hate club"
+      }
+    ],
+    "vote": "Mark Kastelic 69%, Brayden Schenn 23%, Draw 8% (rating 5.21 from 39 votes)",
+    "videos": [
+      {
+        "label": "Watch the fight",
+        "url": "https://www.youtube.com/watch?v=W34ZUanXaAY"
+      }
+    ],
+    "shoresy": "Tom O. has the best record in the Cup and Jordan M. sent a man to his front door on Boxing Day to kick it in. Kastelic takes it 69 to 23 on the vote, and four seconds of hockey later Jeannot does the same thing to Stanley. Four seconds, bud. Tom's boys got gooned twice before the beer guy made it down the aisle. First place in the standings, second place in the parking lot. 9 out of 10, two minutes to Tom for bringing a clipboard to a tilly.",
+    "goon": "Thank you, Mr. Kastelic, that was honest work, and he went again the very next day against Mr. Dillon. That's two, one for each knuckle I like best. Sorry, Mr. Schenn, you answered the bell and I respect that a lot. Both benches got penalty minutes, so really everybody gets a present.",
+    "undercard": [
+      {
+        "title": "Logan Stanley vs. Tanner Jeannot",
+        "date": "Saturday, December 26, 2026",
+        "line": "Islanders vs. Bruins, 1st Period, 4:36, four seconds after the main event. Jeannot 80% on the vote, rating 4.96. Hate club over Anger issues inc, again.",
+        "url": "https://www.youtube.com/watch?v=GS5hYQFcms0",
+        "shoresy": "Same game, same two managers, same result. Jordan M. ran the same play twice and Tom O. bit on it twice, you big dumb trout. 8 out of 10."
+      },
+      {
+        "title": "Easton Cowan vs. Emmitt Finnie",
+        "date": "Tuesday, December 22, 2026",
+        "line": "Maple Leafs vs. Red Wings, 3rd Period, 4:44. Cowan 88% on the vote, rating 5.88, the best-rated fight of the week. Chicago Bedards over Pancakes.",
+        "url": "https://www.youtube.com/watch?v=_ju5GW64emc",
+        "shoresy": "Cowan wins the best scrap of the week and Michael G. still put up 87.5 points and lost to Will. Your kid is out there throwing bombs for a manager who brought a juice box. Finnie showed up, stick taps. 7 out of 10."
       }
     ],
     "image": null
